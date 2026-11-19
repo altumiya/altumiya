@@ -1,11 +1,11 @@
-# Hi, I'm Altaf Hussain 👋
+# Hi, I'm Altaf Hussain
 
 I’m a passionate web developer who enjoys building modern, responsive, and interactive applications. I love turning ideas into real-world projects and continuously learning new technologies to improve my skills and create meaningful user experiences.
 
-- 🌱 Currently learning and growing in full-stack web development
-- 💻 Interested in frontend, backend, and cloud-based application development
-- 🚀 Building projects with JavaScript, TypeScript, React, Node.js, and modern tools
-- 📌 Always exploring ways to create cleaner, smarter, and scalable solutions
+- Currently learning and growing in full-stack web development
+- Interested in frontend, backend, and cloud-based application development
+- Building projects with JavaScript, TypeScript, React, Node.js, and modern tools
+- Always exploring ways to create cleaner, smarter, and scalable solutions
 
 ---
 
@@ -107,4 +107,4 @@ I’m always open to learning, collaboration, and interesting opportunities.
 
 I enjoy building projects that solve real problems, even if they start small. I believe consistency, experimentation, and curiosity are the biggest drivers of growth in tech.
 
-Thanks for visiting my profile! 🚀
+Thanks for visiting my profile! 
