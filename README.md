@@ -1,6 +1,6 @@
 # Hi, I'm Altaf Hussain
 
-I’m a passionate web developer who enjoys building modern, responsive, and interactive applications. I love turning ideas into real-world projects and continuously learning new technologies to improve my skills and create meaningful user experiences.
+I’m a passionate web developer who enjoys building modern, responsive, and interactive applications. I love turning ideas into real-world projects and continuously learning new technologies to improve my craft.
 
 - Currently learning and growing in full-stack web development
 - Interested in frontend, backend, and cloud-based application development
@@ -11,7 +11,7 @@ I’m a passionate web developer who enjoys building modern, responsive, and int
 
 ## About Me
 
-I enjoy working on web applications that are practical, user-friendly, and visually engaging. My focus is on building strong user experiences while also understanding the underlying architecture and performance considerations behind them.
+I enjoy working on web applications that are practical, user-friendly, and visually engaging. My focus is on building strong user experiences while also understanding the underlying architecture behind a great product.
 
 I’ve worked with:
 - Frontend technologies like React, Next.js, HTML, CSS, Bootstrap, and Tailwind CSS
@@ -45,6 +45,11 @@ I’m the kind of developer who likes to experiment, build, and improve — whet
 ### Database & Cloud
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+### Tools & Concepts
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA-0A66C2?style=for-the-badge&logoColor=white)
+![OOPS](https://img.shields.io/badge/OOPS-6C5CE7?style=for-the-badge&logoColor=white)
 
 ---
 
@@ -107,4 +112,4 @@ I’m always open to learning, collaboration, and interesting opportunities.
 
 I enjoy building projects that solve real problems, even if they start small. I believe consistency, experimentation, and curiosity are the biggest drivers of growth in tech.
 
-Thanks for visiting my profile! 
+Thanks for visiting my profile!
