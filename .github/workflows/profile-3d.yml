@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
-          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           USERNAME: altumiya
       - name: Commit & Push
         run: |
