@@ -72,10 +72,10 @@
 <br/>
 
 <!-- 02 // THE CONTRIBUTION TOPOGRAPHY -->
-<h3><code>02 //</code> THE CONTRIBUTION TOPOGRAPHY (365 DAYS)</h3>
+<h3><code>02 //</code> THE CONTRIBUTION TOPOGRAPHY</h3>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=altumiya&bg_color=0d1117&color=c9d1d9&line=00ffa3&point=38bdf8&area=true&area_color=00ffa3&border_color=1f2937&custom_title=Contribution%20Topography%20(365%20Days)" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=altumiya&bg_color=0d1117&color=c9d1d9&line=00ffa3&point=38bdf8&area=true&area_color=00ffa3&border_color=1f2937&radius=8&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 <br/>
