@@ -1,115 +1,188 @@
-# Hi, I'm Altaf Hussain
+<!-- TOP HERO BANNER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,60:0D252B,100:047857&height=220&section=header&text=ALTAF%20HUSSAIN&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20WEB%20DEVELOPER%20%E2%80%A2%20%40altumiya&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Altaf Hussain Hero Banner" />
+</div>
 
-I’m a passionate web developer who enjoys building modern, responsive, and interactive applications. I love turning ideas into real-world projects and continuously learning new technologies to improve my craft.
+<!-- LIVE STATUS & ROLE PILLS -->
+<div align="center">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-active__session__altaf.ts-0B1120?style=for-the-badge&labelColor=052E16" alt="Live Session" />
+  <img src="https://img.shields.io/badge/Frontend_%26_Backend-111827?style=for-the-badge&logo=code&logoColor=00FFA3" alt="Frontend & Backend" />
+  <img src="https://img.shields.io/badge/Next.js_%2F_React-111827?style=for-the-badge&logo=react&logoColor=38BDF8" alt="Next.js & React" />
+  <img src="https://img.shields.io/badge/Node.js_%2F_Express-111827?style=for-the-badge&logo=nodedotjs&logoColor=00FFA3" alt="Node.js & Express" />
+  <img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/AWS_%26_Cloud-111827?style=for-the-badge&logo=amazonaws&logoColor=F59E0B" alt="AWS & Cloud" />
+</div>
 
-- Currently learning and growing in full-stack web development
-- Interested in frontend, backend, and cloud-based application development
-- Building projects with JavaScript, TypeScript, React, Node.js, and modern tools
-- Always exploring ways to create cleaner, smarter, and scalable solutions
+<br/>
 
----
+<!-- ANIMATED TERMINAL SUBHEADER -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=00FFA3&background=0D1117&center=true&vCenter=true&width=760&height=46&lines=%3E+npm+run+dev+--altaf-portfolio+%5B60+FPS%5D;%3E+building+cleaner%2C+smarter%2C+scalable+solutions...;%3E+turning+ideas+into+modern%2C+responsive+web+applications" alt="Terminal Typing Animation" />
+</div>
 
-## About Me
+<br/>
 
-I enjoy working on web applications that are practical, user-friendly, and visually engaging. My focus is on building strong user experiences while also understanding the underlying architecture behind a great product.
+<!-- 01 // ABOUT ME & GITHUB STATS -->
+<h3><code>01 //</code> ABOUT ME &amp; GITHUB STATS</h3>
 
-I’ve worked with:
-- Frontend technologies like React, Next.js, HTML, CSS, Bootstrap, and Tailwind CSS
-- Backend tools like Node.js and Express.js
-- Databases such as MongoDB
-- Cloud services like AWS
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>👨‍💻 About Me</strong><br/><br/>
+      I’m a passionate web developer who enjoys building modern, responsive, and interactive applications. I love turning ideas into real-world projects and continuously learning new technologies to improve my craft. My focus is on building strong user experiences while also understanding the underlying architecture behind a great product.
+      <br/><br/>
+      <ul>
+        <li>Currently learning and growing in <strong>full-stack web development</strong></li>
+        <li>Interested in <strong>frontend, backend, and cloud-based</strong> application development</li>
+        <li>Building projects with <strong>JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB &amp; AWS</strong></li>
+        <li>Always exploring ways to create cleaner, smarter, and scalable solutions</li>
+      </ul>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=altumiya&show_icons=true&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=c9d1d9&ring_color=00ffa3" width="100%" alt="Altaf Hussain GitHub Stats" />
+      <br/><br/>
+      <img src="https://streak-stats.demolab.com?user=altumiya&background=0d1117&border=1f2937&ring=00ffa3&fire=f59e0b&currStreakLabel=00ffa3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="100%" alt="Altaf Hussain Commit Streak" />
+    </td>
+  </tr>
+</table>
 
-I’m the kind of developer who likes to experiment, build, and improve — whether it’s a small app, a full project, or a reusable UI component.
+<!-- TECH STACK BENTO -->
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <strong>🛠️ Tech Stack &amp; Languages</strong><br/><br/>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nextjs,bootstrap,tailwind,nodejs,express,mongodb,aws,postman&perline=7&theme=dark" alt="Tech Stack Icons" />
+      </a>
+      <br/><br/>
+      <sub><strong>Core Concepts &amp; Tools:</strong></sub><br/>
+      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman" />
+      <img src="https://img.shields.io/badge/DSA-0D1117?style=flat-square&logo=leetcode&logoColor=00FFA3" alt="DSA" />
+      <img src="https://img.shields.io/badge/OOPS-0D1117?style=flat-square&logo=codepen&logoColor=38BDF8" alt="OOPS" />
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=altumiya&layout=compact&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&text_color=c9d1d9" width="100%" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-## Tech Stack
+<!-- 02 // THE CONTRIBUTION TOPOGRAPHY -->
+<h3><code>02 //</code> THE CONTRIBUTION TOPOGRAPHY (365 DAYS)</h3>
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=altumiya&bg_color=0d1117&color=c9d1d9&line=00ffa3&point=38bdf8&area=true&area_color=00ffa3&border_color=1f2937&custom_title=Contribution%20Topography%20(365%20Days)" width="100%" alt="Contribution Activity Graph" />
+</div>
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<br/>
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+<!-- 03 // FEATURED PROJECTS & OPEN SOURCE REPOSITORIES -->
+<h3><code>03 //</code> FEATURED PROJECTS &amp; OPEN SOURCE REPOSITORIES</h3>
 
-### Database & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/movieapp">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=movieapp&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="movieapp" />
+      </a>
+      <br/><sub>🎬 A project focused on movie-related web app functionality and UI.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/reactts">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=reactts&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="reactts" />
+      </a>
+      <br/><sub>⚛️ A TypeScript + React project to build modern UI-based applications.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/nextjsproject">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=nextjsproject&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="nextjsproject" />
+      </a>
+      <br/><sub>▲ A Next.js project exploring production-ready front-end patterns.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/adminpanel">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=adminpanel&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="adminpanel" />
+      </a>
+      <br/><sub>🧰 A dashboard/admin-style interface project.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/enquiryproject">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=enquiryproject&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="enquiryproject" />
+      </a>
+      <br/><sub>🌐 A web project focused on an enquiry or service-oriented workflow.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/basic">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=basic&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="basic" />
+      </a>
+      <br/><sub>🖥️ A foundational project to practice and strengthen core development concepts.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/altumiya/basicpy2">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=altumiya&repo=basicpy2&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=9ca3af" width="100%" alt="basicpy2" />
+      </a>
+      <br/><sub>🐍 A Python-based learning project exploring fundamentals and scripting.</sub>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <strong>Explore All Repositories</strong><br/><br/>
+      <a href="https://github.com/altumiya?tab=repositories">
+        <img src="https://img.shields.io/badge/View_All_Repos_%E2%86%92-00FFA3?style=for-the-badge&logo=github&logoColor=0B0F17" alt="View All Repositories" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-### Tools & Concepts
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA-0A66C2?style=for-the-badge&logoColor=white)
-![OOPS](https://img.shields.io/badge/OOPS-6C5CE7?style=for-the-badge&logoColor=white)
+<br/>
 
----
+<!-- 04 // GOALS & GROWTH TIMELINE -->
+<h3><code>04 //</code> GOALS &amp; GROWTH TIMELINE</h3>
 
-## Featured Projects
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <strong>🚀 Working Toward Becoming a Stronger Full-Stack Developer</strong><br/><br/>
+      🟢 <strong>Frontend Architecture</strong> — Clean, reusable React &amp; Next.js UI systems<br/>
+      🔵 <strong>Scalable Backend Logic</strong> — Robust Node.js, Express &amp; MongoDB APIs<br/>
+      🟠 <strong>Cloud Deployment</strong> — Deeper hands-on AWS deployment knowledge<br/>
+      🟣 <strong>Code Practices</strong> — Clean, maintainable architecture &amp; DSA/OOPS<br/>
+      ⚪ <strong>Product Engineering</strong> — Real-world, end-to-end product development experience
+    </td>
+    <td width="38%" valign="top">
+      <strong>⚡ Fun Fact</strong><br/><br/>
+      I enjoy building projects that solve real problems, even if they start small. I believe consistency, experimentation, and curiosity are the biggest drivers of growth in tech.
+    </td>
+  </tr>
+</table>
 
-Here are some of the projects I’ve worked on:
+<br/>
 
-- 🎬 [movieapp](https://github.com/altumiya/movieapp)  
-  A project focused on movie-related web app functionality and UI.
+<!-- 05 // CONNECT & FOOTER -->
+<h3><code>05 //</code> CONNECT WITH ME</h3>
 
-- ⚛️ [reactts](https://github.com/altumiya/reactts)  
-  A TypeScript + React project to build modern UI-based applications.
+<pre><code>~ git clone https://github.com/altumiya/altumiya.git</code></pre>
 
-- ▲ [nextjsproject](https://github.com/altumiya/nextjsproject)  
-  A Next.js project exploring production-ready front-end patterns.
+<div align="center">
+  <p>I’m always open to learning, collaboration, and interesting opportunities.</p>
+  <a href="https://github.com/altumiya">
+    <img src="https://img.shields.io/badge/GitHub-@altumiya-0D1117?style=for-the-badge&logo=github&logoColor=00FFA3" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/altaf-hussain-shaikh-0625b117b">
+    <img src="https://img.shields.io/badge/LinkedIn-Altaf_Hussain_Shaikh-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+</div>
 
-- 🧰 [adminpanel](https://github.com/altumiya/adminpanel)  
-  A dashboard/admin-style interface project.
+<br/>
 
-- 🌐 [enquiryproject](https://github.com/altumiya/enquiryproject)  
-  A web project focused on an enquiry or service-oriented workflow.
-
-- 🖥️ [basic](https://github.com/altumiya/basic)  
-  A foundational project to practice and strengthen core development concepts.
-
-- 🐍 [basicpy2](https://github.com/altumiya/basicpy2)  
-  A Python-based learning project exploring fundamentals and scripting.
-
----
-
-## GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=altumiya&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=altumiya&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## Goals
-
-I’m working toward becoming a stronger full-stack developer with:
-- Better frontend architecture
-- Scalable backend logic
-- Better cloud deployment knowledge
-- Clean, maintainable code practices
-- Real-world product development experience
-
----
-
-## Connect With Me
-
-I’m always open to learning, collaboration, and interesting opportunities.
-
-- GitHub: [@altumiya](https://github.com/altumiya)
-- LinkedIn: [Altaf Hussain Shaikh](https://www.linkedin.com/in/altaf-hussain-shaikh-0625b117b)
-
----
-
-## Fun Fact
-
-I enjoy building projects that solve real problems, even if they start small. I believe consistency, experimentation, and curiosity are the biggest drivers of growth in tech.
-
-Thanks for visiting my profile!
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,60:0D252B,100:047857&height=110&section=footer&text=ALL%20SYSTEMS%20OPERATIONAL%20%E2%80%A2%20THANKS%20FOR%20VISITING&fontSize=15&fontColor=00FFA3&fontAlignY=72" width="100%" alt="Footer Wave" />
+</div>
