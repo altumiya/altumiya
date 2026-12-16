@@ -18,6 +18,8 @@ jobs:
     name: Generate 3D Contribution Blocks
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
@@ -29,6 +31,19 @@ jobs:
           git add -A .
           if ! git diff --cached --quiet; then
             git commit -m "chore: update 3D contribution blocks"
-            git pull --rebase -X theirs origin main
-            git push
+
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase -X theirs origin/main
+
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+
+              echo "Push attempt $attempt failed; retrying..."
+              sleep 5
+            done
+
+            echo "Failed to push after 5 attempts"
+            exit 1
           fi
