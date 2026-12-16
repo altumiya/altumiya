@@ -50,7 +50,7 @@
     <td width="50%" align="center" valign="middle">
       <img src="https://github-readme-stats.vercel.app/api?username=altumiya&show_icons=true&bg_color=0d1117&border_color=1f2937&title_color=00ffa3&icon_color=38bdf8&text_color=c9d1d9&ring_color=00ffa3" width="100%" alt="GitHub Stats" />
       <br/><br/>
-      <img src="https://streak-stats.demolab.com?user=altumiya&background=0d1117&border=1f2937&ring=00ffa3&fire=f59e0b&currStreakLabel=00ffa3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="100%" alt="Commit Streak" />
+      <img src="https://streak-stats.demolab.com?user=altumiya&background=0d1117&border=1f2937&ring=00ffa3&fire=f59e0b&currStreakLabel=00ffa3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" width="100%" alt="Total Contributions & Commit Streak" />
     </td>
   </tr>
 </table>
@@ -74,11 +74,12 @@
 
 <br/>
 
-<!-- 02 // THE CONTRIBUTION TOPOGRAPHY -->
-<h3><code>02 //</code> THE CONTRIBUTION TOPOGRAPHY</h3>
+<!-- 02 // THE CONTRIBUTION TOPOGRAPHY (3D BLOCKS + TOTAL CONTRIBUTION COUNT) -->
+<h3><code>02 //</code> THE CONTRIBUTION TOPOGRAPHY (3D BLOCKS)</h3>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=altumiya&bg_color=0d1117&color=c9d1d9&line=00ffa3&point=38bdf8&area=true&area_color=00ffa3&border_color=1f2937&radius=8&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Contribution Activity Graph" />
+  <!-- Swap profile-night-green.svg with profile-night-rainbow.svg or profile-gitblock.svg anytime -->
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Blocks & Total Contributions" />
 </div>
 
 <br/>
